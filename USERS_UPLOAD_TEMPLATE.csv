@@ -1,0 +1,19 @@
+name,email,role,skills,pay_rate,rate_type,availability,phone,location,notes
+John Doe,john.doe@example.com,annotator,"LiDAR,3D Annotation,Tracking",25,hourly,full-time,+1-555-0101,San Francisco,CA,Experienced in autonomous driving datasets
+Jane Smith,jane.smith@example.com,team_lead,"LiDAR,Segmentation,Quality Control",35,hourly,part-time,+1-555-0102,Austin,TX,5 years in annotation management
+Bob Johnson,bob.johnson@example.com,annotator,"3D Annotation,Computer Vision",22.50,hourly,full-time,+1-555-0103,Seattle,WA,Specializes in object detection
+Alice Williams,alice.williams@example.com,project_manager,"LiDAR,Project Management,Training",50,fixed,full-time,+1-555-0104,Boston,MA,Former team lead, now managing projects
+Charlie Brown,charlie.brown@example.com,annotator,"Tracking,Video Annotation",20,hourly,freelance,+1-555-0105,Denver,CO,Available weekends
+Diana Martinez,diana.martinez@example.com,team_lead,"LiDAR,QA,Process Improvement",40,hourly,full-time,+1-555-0106,Portland,OR,Process optimization expert
+Eva Anderson,eva.anderson@example.com,annotator,"3D Annotation,Classification",28,hourly,full-time,+1-555-0107,Chicago,IL,Strong background in ML
+Frank Wilson,frank.wilson@example.com,annotator,"LiDAR,Tracking,Data Analysis",30,hourly,part-time,+1-555-0108,Miami,FL,Part-time PhD student
+Grace Lee,grace.lee@example.com,project_manager,"Team Leadership,LiDAR,Agile",55,fixed,full-time,+1-555-0109,Los Angeles,CA,Certified Scrum Master
+Henry Davis,henry.davis@example.com,admin,"System Admin,DevOps,LiDAR",75,fixed,full-time,+1-555-0110,New York,NY,Full system admin access
+Ivy Chen,ivy.chen@example.com,annotator,"LiDAR,3D Annotation,Chinese Bilingual",26,hourly,full-time,+1-555-0111,San Jose,CA,Bilingual annotation capability
+Jack Miller,jack.miller@example.com,team_lead,"Quality Assurance,LiDAR,Training",38,hourly,full-time,+1-555-0112,Phoenix,AZ,QA team lead experience
+Karen White,karen.white@example.com,annotator,"Segmentation,Medical Imaging",32,hourly,freelance,+1-555-0113,Dallas,TX,Background in healthcare data
+Liam Taylor,liam.taylor@example.com,annotator,"LiDAR,Tracking,Robotics",24,hourly,full-time,+1-555-0114,San Diego,CA,Robotics enthusiast
+Mia Rodriguez,mia.rodriguez@example.com,project_manager,"Data Management,LiDAR,Analytics",45,fixed,full-time,+1-555-0115,Houston,TX,Data engineering background
+Noah Thomas,noah.thomas@example.com,annotator,"3D Annotation,Computer Vision",21,hourly,part-time,+1-555-0116,Atlanta,GA,Student intern
+Olivia Harris,olivia.harris@example.com,team_lead,"LiDAR,Process Improvement,Training",36,hourly,full-time,+1-555-0117,Denver,CO,Operations management
+Paul Clark,paul.clark@example.com,annotator,"Tracking,Video Annotation,Spanish Bilingual",23,hourly,full-time,+1-555-0118,Miami,FL,Bilingual in Spanish
